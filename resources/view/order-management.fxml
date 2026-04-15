@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefWidth="1000.0" prefHeight="600.0"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.restaurant.controller.OrderManagementController">
+
+    <children>
+        <VBox spacing="15" alignment="CENTER" layoutX="75" layoutY="20" prefWidth="750">
+
+            <Label text="Order Management" style="-fx-font-size: 24; -fx-font-weight: bold;" />
+
+            <ComboBox fx:id="branchComboBox" promptText="Select Branch" prefWidth="220"/>
+
+            <TableView fx:id="orderTableView" prefWidth="850" prefHeight="250">
+                <columns>
+                    <TableColumn fx:id="orderIdColumn" text="Order ID" prefWidth="100" />
+                    <TableColumn fx:id="tableIdColumn" text="Table ID" prefWidth="100" />
+                    <TableColumn fx:id="itemsColumn" text="Seat Meals" prefWidth="450" />
+                    <TableColumn fx:id="totalColumn" text="Total Price" prefWidth="100" />
+                    <TableColumn fx:id="statusColumn" text="Status" prefWidth="100" />
+                </columns>
+            </TableView>
+
+            <HBox spacing="10" alignment="CENTER">
+                <TextField fx:id="tableIdField" promptText="Table ID" prefWidth="100" />
+                <TextField fx:id="seatNumberField" promptText="Seat Number" prefWidth="100" />
+                <ComboBox fx:id="menuItemComboBox" promptText="Menu Item" prefWidth="180" />
+                <TextField fx:id="quantityField" promptText="Quantity" prefWidth="100" />
+            </HBox>
+
+            <HBox spacing="10" alignment="CENTER">
+                <Button text="Add Seat Meal" onAction="#handleAddSeatMeal" prefWidth="140" />
+                <Button text="Complete Order" onAction="#handleCompleteOrder" prefWidth="140" />
+                <Button text="Refresh" onAction="#handleRefresh" prefWidth="100" />
+                <Button text="Back to Dashboard" onAction="#handleBack" prefWidth="160" />
+            </HBox>
+        </VBox>
+    </children>
+</AnchorPane>

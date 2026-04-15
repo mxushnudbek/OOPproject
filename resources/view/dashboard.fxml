@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefWidth="600.0" prefHeight="400.0"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.restaurant.controller.DashboardController">
+
+    <children>
+        <VBox spacing="20"
+              alignment="CENTER"
+              layoutX="150"
+              layoutY="60"
+              prefWidth="300"
+              prefHeight="260">
+
+            <Label text="Dashboard"
+                   style="-fx-font-size: 24; -fx-font-weight: bold;" />
+
+            <Button fx:id="menuManagementButton"
+                    text="Menu Management"
+                    onAction="#openMenuManagement"
+                    prefWidth="200" />
+
+            <Button fx:id="tableManagementButton"
+                    text="Table Management"
+                    onAction="#openTableManagement"
+                    prefWidth="200" />
+
+            <Button fx:id="reservationManagementButton"
+                    text="Reservation Management"
+                    onAction="#openReservationManagement"
+                    prefWidth="200" />
+
+            <Button fx:id="orderManagementButton"
+                    text="Order Management"
+                    onAction="#openOrderManagement"
+                    prefWidth="200" />
+
+            <Button fx:id="billingManagementButton"
+                    text="Billing Management"
+                    onAction="#openBillingManagement"
+                    prefWidth="200" />
+
+            <Button text="Logout"
+                    onAction="#handleLogout"
+                    prefWidth="200" />
+        </VBox>
+    </children>
+</AnchorPane>

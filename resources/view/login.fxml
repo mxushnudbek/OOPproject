@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefWidth="400.0" prefHeight="300.0"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.restaurant.controller.LoginController">
+
+    <children>
+        <VBox spacing="10"
+              alignment="CENTER"
+              layoutX="100"
+              layoutY="50">
+
+            <Label text="Login" style="-fx-font-size: 20;" />
+
+            <TextField fx:id="usernameField" promptText="Username" />
+            <PasswordField fx:id="passwordField" promptText="Password" />
+
+            <ComboBox fx:id="roleComboBox" promptText="Select Role" prefWidth="200"/>
+
+            <Label fx:id="errorLabel" textFill="red" />
+
+            <Button text="Login" onAction="#handleLogin" />
+        </VBox>
+    </children>
+
+</AnchorPane>

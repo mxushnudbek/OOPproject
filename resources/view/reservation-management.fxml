@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefWidth="850.0" prefHeight="550.0"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.restaurant.controller.ReservationManagementController">
+
+    <children>
+        <VBox spacing="15" alignment="CENTER" layoutX="75" layoutY="20" prefWidth="700">
+
+            <Label text="Reservation Management" style="-fx-font-size: 24; -fx-font-weight: bold;" />
+
+            <TableView fx:id="reservationTableView" prefWidth="700" prefHeight="250">
+                <columns>
+                    <TableColumn fx:id="reservationIdColumn" text="Reservation ID" prefWidth="100" />
+                    <TableColumn fx:id="customerNameColumn" text="Customer Name" prefWidth="150" />
+                    <TableColumn fx:id="tableIdColumn" text="Table ID" prefWidth="90" />
+                    <TableColumn fx:id="peopleColumn" text="People" prefWidth="80" />
+                    <TableColumn fx:id="timeColumn" text="Time" prefWidth="150" />
+                    <TableColumn fx:id="statusColumn" text="Status" prefWidth="120" />
+                </columns>
+            </TableView>
+
+            <HBox spacing="10" alignment="CENTER">
+                <TextField fx:id="customerNameField" promptText="Customer Name" prefWidth="140" />
+                <TextField fx:id="phoneField" promptText="Phone" prefWidth="120" />
+                <ComboBox fx:id="availableTableComboBox" promptText="Available Table" prefWidth="130" />
+                <TextField fx:id="peopleField" promptText="People" prefWidth="90" />
+                <TextField fx:id="timeField" promptText="Reservation Time" prefWidth="160" />
+            </HBox>
+
+            <HBox spacing="10" alignment="CENTER">
+                <Button text="Search Tables" onAction="#handleSearchTables" prefWidth="130" />
+                <Button text="Create Reservation" onAction="#handleCreateReservation" prefWidth="150" />
+                <Button text="Cancel Reservation" onAction="#handleCancelReservation" prefWidth="150" />
+                <Button text="Refresh" onAction="#handleRefresh" prefWidth="100" />
+                <Button text="Back to Dashboard" onAction="#handleBack" prefWidth="160" /></HBox>
+            <Label fx:id="notificationLabel" textFill="blue" />
+        </VBox>
+    </children>
+</AnchorPane>
